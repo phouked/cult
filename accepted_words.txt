@@ -1,0 +1,62 @@
+# CULTURE accepted words config
+# Format:
+# alias=canonical country name
+# abbr:ISO3=display label on map
+#
+# Example:
+# st kitts=saint kitts and nevis
+# abbr:GBR=UK
+
+abbr:USA=USA
+abbr:GBR=UK
+abbr:ARE=UAE
+
+usa=united states of america
+uk=united kingdom
+uae=united arab emirates
+united kingom=united kingdom
+drc=democratic republic of the congo
+dr congo=democratic republic of the congo
+republic of congo=republic of the congo
+congo kinshasa=democratic republic of the congo
+congo brazzaville=republic of the congo
+congo republic=republic of the congo
+ivory coast=cote d ivoire
+czechia=czech republic
+south korea=korea republic of
+north korea=korea democratic peoples republic of
+russia=russian federation
+laos=lao peoples democratic republic
+lesotho=lesotho
+vietnam=viet nam
+swaziland=eswatini
+syria=syrian arab republic
+moldova=moldova republic of
+bolivia=bolivia plurinational state of
+venezuela=venezuela bolivarian republic of
+tanzania=united republic of tanzania
+cape verde=cabo verde
+brunei=brunei darussalam
+palestine=palestine state of
+macedonia=north macedonia
+bahamas=the bahamas
+gambia=the gambia
+micronesia=federated states of micronesia
+fsm=federated states of micronesia
+st kitts=saint kitts and nevis
+st kitts and nevis=saint kitts and nevis
+st lucia=saint lucia
+st vincent=saint vincent and the grenadines
+st vincent and the grenadines=saint vincent and the grenadines
+antigua=antigua and barbuda
+trinidad=trinidad and tobago
+png=papua new guinea
+the vatican=vatican city
+vatican=vatican city
+republic of serbia=serbia
+serbia=serbia
+cyprus=cyprus
+timor leste=east timor
+taiwan=taiwan
+car=central african republic
+sao tome=sao tome and principe
